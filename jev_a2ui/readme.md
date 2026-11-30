@@ -20,4 +20,4 @@ AIと一緒に制作を進めるなかで、判断をアプリに組み込んだ
 
 ## 参考
 
-- [ハンズオン：Jevで問い合わせの緊急性を判定してみよう](./05_hands_on_jev_playground.md)
+- [ハンズオン：Jevで料理に関する判定をしてみよう](./05_hands_on_jev_playground.md)
