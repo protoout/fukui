@@ -3,15 +3,17 @@
 ここではJevを使って、AIに判断や評価をしてもらう体験をします。  
 LLMに文章で答えてもらうときとは違い、Jevでは質問の種類に応じて、確率・選択結果・スコアが返ります。
 
-ソースカツ丼の紹介文を使い、3つの結果を見比べてみましょう。
+料理「ソースカツ丼」をテーマに扱い、3つの結果を見比べてみましょう。
 
 ## 1. 試すアプリケーション
 
 TypeSafe公式Playgroundで、入力した文章をもとにJevの判定を試します。
 
+> <img src="https://i.gyazo.com/31cab25a7302aebd14eb1de0bac0b7e7.png" width="450" alt="ごはんが入っているか聞いた結果は、はいが98％" />
+
 ## 2. ハンズオン：3つの判定を試そう
 
-### 2-1. 「はい」の確率を試そう（Noul）
+### 2-1. 「はい」「いいえ」の確率を試そう（Noul）
 
 1. [TypeSafe公式Playground](https://console.typesafe.ai/playground)を開き、ログインします。
 
@@ -19,7 +21,7 @@ TypeSafe公式Playgroundで、入力した文章をもとにJevの判定を試�
 
 2. ログイン後、左側のサイドバーで「Playground」が選択され、以下のような画面が表示されていればOKです。
 
-   > <img src="https://i.gyazo.com/24a3c6b0df3427b244f6d21b47c4e2c1.png" width="650" alt="ログイン後のPlaygroundにあるStateとQuestionsの入力欄" />
+   > <img src="https://i.gyazo.com/24a3c6b0df3427b244f6d21b47c4e2c1.png" width="450" alt="ログイン後のPlaygroundにあるStateとQuestionsの入力欄" />
 
 3. 画面左上の **State** 欄に、以下の文章を入力します。
 
@@ -27,43 +29,55 @@ TypeSafe公式Playgroundで、入力した文章をもとにJevの判定を試�
    ごはんの上にソースをつけたカツがのっています。
    ```
 
-   > <img src="https://i.gyazo.com/18a7821d20e67550bc8de3d0d3ec1f89.png" width="650" alt="State欄に料理の説明を入力した画面" />
+   > <img src="https://i.gyazo.com/18a7821d20e67550bc8de3d0d3ec1f89.png" width="450" alt="State欄に料理の説明を入力した画面" />
 
 4. 画面左下の **Questions** で **`noul`** を選びます。
 
-   > <img src="https://i.gyazo.com/d3fe2c602ef7acb6d7e1f48e850b16a6.png" width="650" alt="Questionsのnoulボタンの位置" />
+> <img src="https://i.gyazo.com/bf10a6294e9336128298b11d8674f72b.png" width="450" alt="Questionsのnoulカード全体を赤枠で囲んだ画面" />
 
-5. 表示されたひな形の **`instructions`** の引用符の中に「この料理にはごはんが入っていますか？」と入力します。  
-   入力できたら、右下の **Run** ボタンを押します。
+5. 表示されたひな形の **`instructions`** の引用符の中に、現在入っているテキストは削除し以下の文章をコピーして貼り付けます。
 
-   > <img src="https://i.gyazo.com/3ee4b3ed9c7a9c7e52a8c6b1a6efc6e1.png" width="450" alt="赤線で示したinstructionsに質問を入力した画面" />
+```text
+この料理にはごはんが入っていますか？
+```
 
-6. 右側の **Response** に「はい（true）」の確率が表示されます。  
-   この例では98％です。
+6. 入力できたら、右下の **Run** ボタンを押します。
 
-   > <img src="https://i.gyazo.com/31cab25a7302aebd14eb1de0bac0b7e7.png" width="650" alt="ごはんが入っているか聞いた結果は、はいが98％" />
+   > <img src="https://i.gyazo.com/3ee4b3ed9c7a9c7e52a8c6b1a6efc6e1.png" width="250" alt="赤線で示したinstructionsに質問を入力した画面" />
 
-7. 質問を「この料理には麺が入っていますか？」に変えて、もう一度 **Run** を押します。  
-   この例では「はい」が4％なので、「いいえ」の可能性が高いと読み取れます。
+7. 右側の **Response** に「はい（true）」の確率が表示されます。この例では98％です。
 
-   > <img src="https://i.gyazo.com/780ee3ca02869fa0c750de396071fd54.png" width="650" alt="麺が入っているか聞いた結果は、はいが4％" />
+   > <img src="https://i.gyazo.com/31cab25a7302aebd14eb1de0bac0b7e7.png" width="450" alt="ごはんが入っているか聞いた結果は、はいが98％" />
+
+8. 「いいえ」の確率も試してみましょう。    
+質問を`この料理には麺が入っていますか？`に変えて、もう一度 **Run** を押してみてください。  
+「いいえ」の可能性が高いと読み取れます。
+
+   > <img src="https://i.gyazo.com/780ee3ca02869fa0c750de396071fd54.png" width="450" alt="麺が入っているか聞いた結果は、はいが4％" />
 
 ### 2-2. 候補から一つ選んでみよう（Choice）
 
-1. **State** はそのままにして、**Questions** の内容をすべて選択して削除します。
-2. 表示されたカードから **`choice`** を選びます。
+1. **State** はそのままにして、**Questions** の内容をすべて選択して削除します。  
+表示されたカードから **`choice`** を選びます。
 
-   > <img src="https://i.gyazo.com/d9d1d97acd0f2541462cc8f1425ddcca.png" width="650" alt="Questionsのchoiceを選ぶ画面" />
+> <img src="https://i.gyazo.com/82b6fa06a85362d27781a7e39c188854.png" width="450" alt="Questionsのchoiceカード全体を赤枠で囲んだ画面" />
 
-3. **`instructions`** に「ごはんの上にのっているのはどれですか？」と入力します。  
-   **`criteria`** の `option_a`、`option_b`、`option_c` に、順に「カツ」「魚」「たまご」を入力します。
+2. **`instructions`** に現在入っているテキストは削除し以下の文章をコピーして貼り付けます。
 
-   > <img src="https://i.gyazo.com/5b453f1ecf1656c72280efc3dca4e35d.png" width="450" alt="Choiceの質問とカツ・魚・たまごを入力した画面" />
+```text
+ごはんの上にのっているのはどれですか？
+```
 
-4. 右下の **Run** ボタンを押します。  
-   右側の **Response** で、カツに対応する `option_a` が選ばれたことを確認します。この例では100％です。
+> <img src="https://i.gyazo.com/07aa2866d1a04245a085f4c8da82437b.png" width="250" alt="choiceの選択肢を入力する前の画面" />
 
-   > <img src="https://i.gyazo.com/bff31f84f5cd02033e9c14b1bc5c96b7.png" width="650" alt="カツに対応するoption_aが100％で選ばれた結果" />
+3. **`criteria`** の `option_a`、`option_b`、`option_c` に現在入っているテキストは削除し、順に`カツ`、`魚`、`たまご`と入力します。   
+入力できたら、右下の **Run** ボタンを押します。 
+
+> <img src="https://i.gyazo.com/a55c75a31b2cd692ffe45f9e92aabf03.png" width="250" alt="choiceにカツ・魚・たまごを入力した画面" />
+
+4. 右側の **Response** で、カツが選ばれたことを確認してみてください。
+
+   > <img src="https://i.gyazo.com/bff31f84f5cd02033e9c14b1bc5c96b7.png" width="450" alt="カツに対応するoption_aが100％で選ばれた結果" />
 
 ### 2-3. 口コミを基準に沿って評価してみよう（Score）
 
@@ -74,65 +88,50 @@ TypeSafe公式Playgroundで、入力した文章をもとにJevの判定を試�
    ```text
    ソースの味がちょうどよく、ごはんもおいしかったです。
    ```
+> <img src="https://i.gyazo.com/0a1cb606a88e614da8dc5b1acab32564.png" width="450" alt="State欄に口コミを入力した画面" />
 
 2. **Questions** の内容をすべて選択して削除し、表示されたカードから **`score`** を選びます。
 
-   > <img src="https://i.gyazo.com/d5279ed0857580bedd5e46dbbe785cb1.png" width="650" alt="口コミを入力し、赤枠のscoreを選ぶ画面" />
+> <img src="https://i.gyazo.com/045357ed89ff648514e9ad807fe6f709.png" width="450" alt="Questionsのscoreカード全体を赤枠で囲んだ画面" />
 
-3. ひな形の **`instructions`** の引用符の中に、以下の文章をコピーして貼り付けます。
+3. ひな形の **`instructions`** に現在入っているテキストは削除し、以下の文章をコピーして貼り付けます。
 
    ```text
-   この口コミをもとに、ソースカツ丼の提供方法をどの程度見直す必要があるか評価してください
+   この口コミをもとに、ソースカツ丼の提供方法をどの程度見直す必要があるか評価してください。
    ```
 
    > <img src="https://i.gyazo.com/fb5179a05d7209d29f67dc7d57268994.png" width="450" alt="instructionsに質問を入力した画面" />
 
-4. **`criteria`** の英語の例文を、次の文章に上から順に置き換えます。  
-   各行の引用符の中だけを選び、対応する文章を一つずつコピーして貼り付けます。
-
-   **0点**
-
-   ```text
-   不満がなく、今のまま提供を続けられる
+4. **`criteria`** に現在入っているテキストを以下の文章に上から順に置き換えます。   
+入力できたら、右下の **Run**ボタンを押します。  
+  
+  ```text
+  不満がなく、今のまま提供を続けられる
    ```
-
-   **1点**
-
+   
    ```text
    気になる点があり、改善の余地がある
    ```
-
-   **2点**
-
+   
    ```text
    強い不満があり、優先して見直す必要がある
    ```
 
    > <img src="https://i.gyazo.com/6941ead3594ef38481a6e92001469dac.png" width="450" alt="criteriaに3段階の評価基準を入力した画面" />
 
-5. 右下の **Run** を押します。  
-   右側の **Response** にスコアが表示されます。この例では **0点** で、「不満がなく、今のまま提供を続けられる」という評価です。
+5. 右側の **Response** にスコアが表示されます。「不満がなく、今のまま提供を続けられる」という評価になっています。
 
-   > <img src="https://i.gyazo.com/d347d13ffb1e49dc506777925a2bb673.png" width="650" alt="最初の口コミのスコアが0点と表示された画面" />
+   > <img src="https://i.gyazo.com/d347d13ffb1e49dc506777925a2bb673.png" width="450" alt="最初の口コミのスコアが0点と表示された画面" />
 
-6. **State** を以下の口コミに差し替え、もう一度 **Run** を押します。  
-   この例では **1点** で、「気になる点があり、改善の余地がある」という評価です。
+6. **State** を`おいしかったですが、ごはんが少し硬かったです。`という口コミに差し替え、もう一度 **Run** ボタンを押します。  
+「気になる点があり、改善の余地がある」という評価です。
 
-   ```text
-   おいしかったですが、ごはんが少し硬かったです。
-   ```
+   > <img src="https://i.gyazo.com/9220596449af313465439df64466c9b4.png" width="450" alt="ごはんが少し硬かったという口コミのスコアが1点と表示された画面" />
 
-   > <img src="https://i.gyazo.com/9220596449af313465439df64466c9b4.png" width="650" alt="ごはんが少し硬かったという口コミのスコアが1点と表示された画面" />
+7. 今度は、**State** を`ごはんが柔らかく、ソースも濃すぎて半分残しました。`という口コミに差し替え、 **Run** ボタンを押してみましょう。   
+「強い不満があり、優先して見直す必要がある」という評価です。
 
-7. **State** を以下の口コミに差し替え、同じ評価基準で **Run** ボタンを押します。
-
-   ```text
-   ごはんが柔らかく、ソースも濃すぎて半分残しました。
-   ```
-
-   この例は **2点** でした。「強い不満があり、優先して見直す必要がある」という評価です。
-
-   > <img src="https://i.gyazo.com/6738e0ae63af253b8dc7f6ee4a9dec1f.png" width="650" alt="ごはんが柔らかくソースが濃すぎたという口コミのスコアが2点と表示された画面" />
+   > <img src="https://i.gyazo.com/6738e0ae63af253b8dc7f6ee4a9dec1f.png" width="450" alt="ごはんが柔らかくソースが濃すぎたという口コミのスコアが2点と表示された画面" />
 
 ## 3. Tips
 
@@ -140,17 +139,17 @@ TypeSafe公式Playgroundで、入力した文章をもとにJevの判定を試�
 
 | 種類 | どんなときに使う？ | 返ってくる結果 |
 | --- | --- | --- |
-| Noul | ある条件に当てはまるかを知りたいとき | 「はい」の確率 |
+| Noul | ある条件に当てはまるかを知りたいとき | 「はい」「いいえ」の確率 |
 | Choice | 用意した候補の中から一つ選びたいとき | 選ばれた候補と、各候補の確率 |
 | Score | 決めた基準に沿って、程度を評価したいとき | 基準に沿ったスコア |
 | box | 画像の中で物の位置を知りたいとき | 対象を囲む四角い枠の座標 |
 
 ### 3-2. boxとは？
 
-**box** は、画像の中で探したいものの位置を、四角い枠の座標で返す質問タイプです。
-たとえば、ソースカツ丼の画像からカツの位置を探せます。
+**box** は、画像の中で探したいものの位置を、四角い枠の座標で返す質問タイプです。  
+たとえば、ソースカツ丼の画像からカツの位置を探すことができます。
 
-> <img src="https://i.gyazo.com/22c14ce0ba8f399e4c834c91489eb358.png" width="450" alt="Questionsの質問タイプ一覧でboxを赤枠で示した画面" />
+> <img src="https://i.gyazo.com/22c14ce0ba8f399e4c834c91489eb358.png" width="250" alt="Questionsの質問タイプ一覧でboxを赤枠で示した画面" />
 
 1. **Questions** の内容をすべて選択して削除し、**`box`** を選びます。
 2. [ソースカツ丼のサンプル画像をダウンロードします](https://gyazo.com/fdf67654ea345a961c5b44fffc2ac3c9)。  
@@ -161,12 +160,13 @@ TypeSafe公式Playgroundで、入力した文章をもとにJevの判定を試�
    ```text
    画像の中に写っているカツの部分を囲んでください。
    ```
-
+   
 4. **Run** を押し、右側の **Response** で枠の座標を確認します。  
    返された枠の位置を元画像と見比べて、指定した部分を囲んでいるか確認してみましょう。
 
-[TypeSafe公式ドキュメント「Box」](https://docs.typesafe.ai/primitives/box)
+> <img src="https://i.gyazo.com/ab28c58b133bd1541d83268b5ef4457f.png" width="450" alt="boxでソースカツ丼の画像からカツの位置を検出した結果" />
 
+参考：[TypeSafe公式ドキュメント「Box」](https://docs.typesafe.ai/primitives/box)
 参考：[ソースカツ丼の判定（Xの投稿）](https://x.com/riyu__li/status/2127276979636638156)
 
 
