@@ -24,7 +24,7 @@ PCのChromeで、ページの自動翻訳がオフになっていることを確
 
    > <img src="https://i.gyazo.com/24a3c6b0df3427b244f6d21b47c4e2c1.png" width="650" alt="ログイン後のPlaygroundにあるStateとQuestionsの入力欄" />
 
-※ Jevのハンズオンは、当日時間があれば実施します。
+※ Jevのハンズオンは、当日時間があれば体験いただきます。
 
 ---
 
