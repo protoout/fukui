@@ -1,6 +1,6 @@
-# 生成UI「A2UI」と意思決定モデル「Jev」
+# Generative UI「A2UI」と意思決定モデル「Jev」
 
-ここでは、生成UIを実現する仕組みの一つであるA2UIと、意思決定モデルの代表例であるJevについて触れます。  
+ここでは、Generative UI（生成UI）を実現する仕組みの一つであるA2UIと、意思決定モデルの代表例であるJevについて触れます。  
 
 画面の見せ方や操作の幅を広げたりする仕組みや、必要な判断だけをAIに任せる体験しながら、今後の制作の可能性を試していきましょう。
 
@@ -10,10 +10,10 @@
 
 ## 本編
 
-### ■ 生成UI（A2UI）
+### ■ Generative UI（A2UI）
 
-- [座学：生成UIを実現する仕組みの一つ「A2UI」に触れよう](./03_lecture_a2ui.md)
-- [ハンズオン：生成UIに触れながら旅行の計画を立ててみよう](./04_hands_on_a2ui_playground.md)
+- [座学：Generative UI（生成UI）を実現する仕組みの一つ「A2UI」に触れよう](./03_lecture_a2ui.md)
+- [ハンズオン：Generative UI（生成UI）に触れながら旅行の計画を立ててみよう](./04_hands_on_a2ui_playground.md)
 
 ### ■ 意思決定モデル（Jev）
 
