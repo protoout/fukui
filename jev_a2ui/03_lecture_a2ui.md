@@ -9,6 +9,8 @@
 Generative UI（生成UI）とは、AIが会話の内容に合わせて、ボタンやグラフなどを使った画面をその場で組み立てて返す仕組みです。    
 この教材では「生成UI」と呼んでいきます。
 
+参考：[Google Cloud「生成 UI とは」](https://cloud.google.com/discover/generative-ui?hl=ja)
+
 ### 1-1. 生成AIのテキストチャットと生成UIの違い
 
 テキストチャットでは希望を文章で伝えますが、生成UIではチャットに表示されたカードやフォームを操作して、候補を選んだり条件を変えることができます。  
@@ -24,31 +26,52 @@ Generative UI（生成UI）とは、AIが会話の内容に合わせて、ボタ
 
 > <img src="https://i.gyazo.com/81dd80230b39fa3a2e6cc63b61676b04.png" width="70%" alt="福井旅行の3つのプランを、左は文章で、右はカードと比較表で表示した例" />
 
-### 1-2. 生成UIの3つのアプローチ
+### 1-2. 生成UIを試すには
 
-生成UIの作り方は、大きく3つに分けて考えられます。   
-画面のコードを生成する方法、用意された部品を組み合わせる方法、用意された画面部品を選ぶ方法です。
+生成UIは、
+また、身近な生成AIサービスでも体験することができます。    
 
-「泊まる宿を、写真と料金で比べたい」という相談を例に、それぞれの方法で宿のカードがどう作られるか見てみましょう。
+- **ChatGPTのIntelligent UI**：質問に合わせて、操作できるグラフやフォームがチャット内に表示されます。   
+参考：[ChatGPT公式ヘルプ](https://help.openai.com/en/articles/20001598-intelligent-ui-in-chatgpt)
+- **GoogleのGemini**：条件を変えながら結果を確認できるグラフやシミュレーションを生成できます。   
+参考：[Google公式ブログ](https://blog.google/innovation-and-ai/products/gemini-app/3d-models-charts/)
+- **AnthropicのClaude Artifacts**：会話の横にダッシュボードや小さなツールを作り、その場で操作できます。  
+参考：[Claude公式ヘルプ](https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them)
 
-| 種類 | 代表例 | 宿の写真と宿泊料金をカードに表示する場合 |
+> <img src="https://i.gyazo.com/431f2cbacc4a483411d069ceb79aa2b6.png" width="70%" alt="ChatGPT・Gemini・Claudeで生成した旅行プランの画面を並べた比較" />
+
+### 1-3. 生成UIをアプリに組み込むには
+
+自分のアプリに組み込む場合は、どのような方法があるのでしょうか。
+
+たとえば旅行アプリで宿の写真と料金を表示するのであれば、アプリ側で紹介カードを作っておくことも、AIに写真や料金の並べ方を決めてもらうこともできます。  
+このように、アプリ側で何を用意し、AIに何を決めてもらうかによって、実装方法が変わります。  
+
+ここでは、開発者向けに実装方式を比較しているGoogle Cloudの解説を例に、3つの方法を紹介します。 
+
+| 実装方法 | 宿の写真と料金を表示する場合 | 	関連技術の例 |
 | --- | --- | --- |
-| Open-Ended（画面のコードを生成する） | MCP Appsを使った実装例 | AIが、宿の写真と宿泊料金を横に並べて表示するコードを書く |
-| Declarative（部品を組み合わせる） | **A2UI**、Open-JSON-UI | AIが、アプリにある写真欄と料金欄を使って「左に宿の写真、右に宿泊料金」と指定する |
-| Static（用意した部品を選ぶ） | CopilotKit、AI SDK UI | AIが既存の「宿の紹介カード」を選ぶと、宿ごとの写真と料金が決まった位置に入る |
-  
-図の3列は、同じ宿の写真と料金（12,000円）を表示するまでの手順で、同じ宿カードでも作り方が異なります。
+| 静的（Static） | AIが用意済みの宿カードを選び、アプリが決まった位置に写真と料金を入れます。 | Vercel AI SDK UI、CopilotKit Tool Rendering |
+| 宣言型（Declarative） | AIが「左に写真、右に料金」と指定し、アプリが手元の部品を組み合わせて表示します。 | **A2UI**、Open-JSON-UI |
+| 自由形式（Open-Ended） | AIが写真と料金を並べる画面のコードを生成し、アプリが表示します。 | MCP Apps |
 
-> <img src="https://i.gyazo.com/94b4d7711ce6ac475658aa677ea7072a.png" width="70%" alt="同じ宿カードを、Open-Endedではコードで作り、Declarativeでは部品を組み合わせ、Staticでは用意済みのカードから選ぶ比較図" />
-> 
-> OpenAI（ChatGPT）による生成
+参考：[Google Cloud「生成 UI とは」](https://cloud.google.com/discover/generative-ui?hl=ja)
 
-この3つのうち、今回は **Declarative（宣言型）** について触れていきます。  
-AIが「写真の横に料金を置く」と指定し、アプリが手持ちの部品でその画面を組み立てるための通信ルールの1つ、**A2UI**を体験してみましょう。  
+宣言型の実装に使える仕組みの一つとして、2026年11月、Googleから **A2UI 1.0** が登場しました。  
+A2UIは、AIが画面の構成をアプリに伝えるための共通ルールです。 
+
+今回はA2UIを使い、アプリに用意した部品の選び方や並べ方を変えると、同じ情報でも見せ方がどう変わるかを試してみましょう。
+
+参考：[GoogleによるA2UI 1.0の公開発表](https://developers.googleblog.com/a2ui-10-build-delightful-fast-reliable-agentic-experiences/)  
+
+#### ◼️ 参考資料（Google Cloud以外の解説）
+
+- [CopilotKitの開発者向けガイド](https://copilotkit-public-assets.s3.us-east-1.amazonaws.com/socials/generative-ui-guide.pdf#page=5)：CopilotKitのガイドでも、画面構成の自由度に応じて「静的」「宣言型」「自由形式」の3つを紹介しています。
+- [koromo「Generative UI完全ガイド」](https://koromo.io/blog/llm-generative-ui-guide/)：AIが画面のコードを生成する方式と、用意済みの画面部品を使う方式の2つに整理しています。 
 
 ## 2. A2UIについて
 
-A2UI（Agent-to-UI）とは、Googleが2025年12月にオープンソースで公開した、AIエージェントとアプリの間で画面の構成を伝えるプロトコル（通信ルール）です。  
+A2UI（Agent-to-UI）とは、Googleが2025年12月にオープンソースで公開した、AIエージェントとアプリの間で画面の構成を伝える **プロトコル（通信ルール）** です。  
 
 A2UIでは、AIとアプリが、表示の指示や選択の結果を決まった項目名で読み取れるようにするため**JSON**という形式でメッセージをやり取りしています。   
 
