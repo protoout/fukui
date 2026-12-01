@@ -22,7 +22,7 @@ Generative UI（生成UI）とは、AIが会話の内容に合わせて、ボタ
 
 一方で右の生成UIでは、予算の目安がカードで表示され、観光スポットやグルメなどの項目ごとにプランの違いを視覚的に比べることができます。
 
-> <img src="https://i.gyazo.com/05df3123573c55285a8010b7744a0410.png" width="450" alt="福井旅行の3つのプランを、左は文章で紹介し、右は予算の目安と項目別の比較表で表示した例" />
+> <img src="https://i.gyazo.com/05df3123573c55285a8010b7744a0410.png" width="70%" alt="福井旅行の3つのプランを、左は文章で紹介し、右は予算の目安と項目別の比較表で表示した例" />
 
 ### 1-2. 生成UIの3つのアプローチ
 
@@ -39,7 +39,7 @@ Generative UI（生成UI）とは、AIが会話の内容に合わせて、ボタ
   
 図の3列は、同じ宿の写真と料金（12,000円）を表示するまでの手順で、同じ宿カードでも作り方が異なります。
 
-> <img src="https://i.gyazo.com/94b4d7711ce6ac475658aa677ea7072a.png" width="450" alt="同じ宿カードを、Open-Endedではコードで作り、Declarativeでは部品を組み合わせ、Staticでは用意済みのカードから選ぶ比較図" />
+> <img src="https://i.gyazo.com/94b4d7711ce6ac475658aa677ea7072a.png" width="70%" alt="同じ宿カードを、Open-Endedではコードで作り、Declarativeでは部品を組み合わせ、Staticでは用意済みのカードから選ぶ比較図" />
 > 
 > OpenAI（ChatGPT）による生成
 
@@ -56,7 +56,7 @@ A2UIでは、AIとアプリが、表示の指示や選択の結果を決まっ�
 > たとえば、以下図の `"text": "森の宿"` では、`text` が項目名で、「森の宿」がその値です。  
 > アプリはこの値を読み取り、画面に「森の宿」と表示します。
 
-> <img src="https://i.gyazo.com/22c88961515eb46306007799011f9fe8.png" width="450" alt="AIが宿カードの表示をJSONで指示し、利用者が「森の宿」を選ぶと、アプリが選ばれた宿のIDをJSONでAIに返す" />  
+> <img src="https://i.gyazo.com/22c88961515eb46306007799011f9fe8.png" width="70%" alt="AIが宿カードの表示をJSONで指示し、利用者が「森の宿」を選ぶと、アプリが選ばれた宿のIDをJSONでAIに返す" />  
 > 
 > OpenAI（ChatGPT）による生成
 
