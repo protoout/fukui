@@ -14,10 +14,10 @@ Googleアカウントを使うか、下のフォームに入力して、アカ�
 
 > <img src="https://i.gyazo.com/dbade4aeebcac438b8ceb5acca11cf18.png" width="650" alt="中央に入力欄が表示されたA2UI Playgroundの初期画面" />
 
-### 2. 生成AIサービスのアカウント作成・ログイン
+### 2. 生成AIサービスのログイン
 
-生成AIサービス（ChatGPT・Gemini・Copilotなど）のアカウント（無料版）を作成してください。  
-アカウントがある方は、ログインできるか確認をしてください。
+生成AIサービス（ChatGPT・Gemini・Copilotなど）にログインができるか確認をしてください。  
+アカウント（無料版）を持っていない方は、作成をしてください。  
 
 【ログイン後の画面（例：ChatGPT）】
 以下のような画面になっていればOKです。
