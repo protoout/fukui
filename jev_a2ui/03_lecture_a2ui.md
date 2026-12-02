@@ -28,9 +28,9 @@ Generative UI（生成UI）とは、AIが会話の内容に合わせて、ボタ
 
 ### 1-2. 生成UIを試すには
 
-生成UIは、
-また、身近な生成AIサービスでも体験することができます。    
-
+生成UIは、ブラウザのデモや公開サンプルで試すことができたり、自分のアプリに組み込んで使う方法もあります。  
+また、ChatGPT、Gemini、Claudeなど、生成UIに対応する身近な生成AIサービスでも体験することが可能です。  
+ 
 - **ChatGPTのIntelligent UI**：質問に合わせて、操作できるグラフやフォームがチャット内に表示されます。   
 参考：[ChatGPT公式ヘルプ](https://help.openai.com/en/articles/20001598-intelligent-ui-in-chatgpt)
 - **GoogleのGemini**：条件を変えながら結果を確認できるグラフやシミュレーションを生成できます。   
@@ -56,6 +56,8 @@ Generative UI（生成UI）とは、AIが会話の内容に合わせて、ボタ
 | 自由形式（Open-Ended） | AIが写真と料金を並べる画面のコードを生成し、アプリが表示します。 | MCP Apps |
 
 参考：[Google Cloud「生成 UI とは」](https://cloud.google.com/discover/generative-ui?hl=ja)
+
+#### ◼️ 宣言型の代表例
 
 宣言型の実装に使える仕組みの一つとして、2026年11月、Googleから **A2UI 1.0** が登場しました。  
 A2UIは、AIが画面の構成をアプリに伝えるための共通ルールです。 
