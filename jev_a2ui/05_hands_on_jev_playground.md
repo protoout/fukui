@@ -66,7 +66,7 @@ TypeSafe公式Playgroundで、入力した文章をもとにJevの判定を試�
 
 ### 2-2. 候補から一つ選んでみよう（Choice）
 
-1. Stateはそのままにして、Questionsの内容をすべて選択して削除します。  
+1. Stateはそのままにして、Questionsの内容をすべて選択して削除します。    
 表示されたカードから`choice`を選びます。
 
 > <img src="https://i.gyazo.com/82b6fa06a85362d27781a7e39c188854.png" width="450" alt="Questionsのchoiceカード全体を赤枠で囲んだ画面" />
@@ -88,7 +88,57 @@ TypeSafe公式Playgroundで、入力した文章をもとにJevの判定を試�
 
    > <img src="https://i.gyazo.com/bff31f84f5cd02033e9c14b1bc5c96b7.png" width="450" alt="カツに対応するoption_aが100％で選ばれた結果" />
 
-### 2-3. 
+
+### 2-3. カツの衣の色を評価してみよう（Score）
+
+カツの写真を使い、写真で見える衣の色を、揚がり具合の目安として3段階で評価します。
+
+1. `State` 欄に入っている文字を削除し、`/` を入力します。  
+表示されたメニューから、事前準備でダウンロードした「衣の色が薄いカツ」の画像をアップロードします。
+
+   > <img src="https://i.gyazo.com/eedd67323e61af60eb2958c3f0227ef8.png" width="450" alt="State欄に衣の色が薄いカツの画像をアップロードした画面" />
+
+2. `Questions` 欄の内容を消し、表示されたカードから `score` を選びます。
+
+   > <img src="https://i.gyazo.com/f7122efefdd762038c1239b01a11ff03.png" width="450" alt="Questions欄の右上にあるscoreカードを赤枠で示した画面" />
+
+3.  `instructions` の中を、以下の文章に置き換えます。
+
+   ```text
+   写真に写っているカツの衣の色を見て、揚げ色を基準に評価してください。
+   ```
+
+   > <img src="https://i.gyazo.com/be1f3f58e804804a2c2e86a72593dc75.png" width="450" alt="instructionsに衣の色を評価する質問を入力した画面" />
+
+4. `criteria` に次の3つの基準を上から順に入れ、右下の `Run` ボタンを押します。
+
+   ```text
+   衣の色が薄く、揚げ色がまだ浅い
+   ```
+   
+   ```text
+   衣がきつね色で、揚げ色がちょうどよい
+   ```
+
+   ```text
+   衣に黒っぽく焦げた部分が目立つ
+   ```
+
+   > <img src="https://i.gyazo.com/5e56fa2a2cf16a5e713431e7e31635b2.png" width="450" alt="criteriaに3つの評価基準を入力し、右下にRunボタンが表示された画面" />
+
+5. 右側の `Response` でスコアを確認し、判定が「揚げ色がまだ浅い」という評価になっていればOKです。
+
+   > <img src="https://i.gyazo.com/bb55f4ca2505c385bb097ce99342b04b.png" width="450" alt="薄い衣のカツはスコア0.02で、0の評価基準が98％と表示された画面" />
+
+6. `State` の画像を「衣がきつね色のカツ」に差し替え、同じ質問と基準で `Run` を押します。  
+右側の `Response` で、1の「衣がきつね色で、揚げ色がちょうどよい」が最も高ければOKです。
+
+   > <img src="https://i.gyazo.com/1b1e043abf075f15c3d08c64d9602a8d.png" width="450" alt="きつね色の衣のカツはスコア1.01で、1の評価基準が98％と表示された画面" />
+
+7. `State` の画像を「衣が焦げているカツ」に差し替え、同じ質問と基準で `Run` を押します。  
+右側の `Response` で、2の「衣に黒っぽく焦げた部分が目立つ」が最も高ければOKです。
+
+> <img src="https://i.gyazo.com/19fd17b1edda0581131d0cacd5ad6b0a.png" width="450" alt="衣が焦げているカツ" />
 
 ## 3. Tips
 
