@@ -73,15 +73,13 @@ Jevの判定結果をもとに、通知を出したり担当先を振り分け�
 
 ### 2-3. Jevの取り入れ方
 
-Jevを取り入れるには、主に3つの方法があります。
+Jevは、ブラウザの[TypeSafe公式Playground](https://console.typesafe.ai/playground)で試すことができます。  
+また、開発ツールを使って実装を進めたり、アプリやワークフローに組み込んで使うこともできます。
 
-| 方法 | 使い方 |
-| --- | --- |
-| 業務ワークフローに組み込む | Difyに「TypeSafe AI」プラグインを追加し、APIキーを登録して、質問分類器でJevを使います。<br>参考：[Dify Marketplace](https://marketplace.dify.ai/plugin/langgenius/typesafe_ai) |
-| 開発ツールから使う | Claude CodeやCodexにTypeSafe公式スキルを追加し、Jevを使う機能を実装します。<br>参考：[Agent skill](https://docs.typesafe.ai/agent-skill) |
-| 自分のアプリに組み込む | APIやSDKでJevを呼び出し、判定結果をアプリの処理に使います。LangChainとの連携もできます。<br>参考：[Quick start](https://docs.typesafe.ai/introduction/quickstart)<br>参考：[LangChain quickstart](https://docs.typesafe.ai/cookbooks/langchain_quickstart) |
-
-ブラウザで手軽に試すことができる[TypeSafe公式Playground](https://console.typesafe.ai/playground)もあります。
+| 方法 | 使い方 | 参考記事 |
+| --- | --- | --- |
+| 開発ツールを使って実装する | Claude CodeやCodexにTypeSafe公式のAgent Skillを追加し、Jevを呼び出す機能の実装に活用します。 | ・[TypeSafe公式のAgent Skill](https://docs.typesafe.ai/agent-skill) |
+| アプリやワークフローに組み込む | REST APIやTypeSafeのSDKでJevを呼び出し、判定結果をアプリの処理に使います。<br>LangChainやDify、Node-REDなど、HTTPリクエストを送れる環境からJevのREST APIを呼び出せます。 | ・[TypeSafe公式Quick Start](https://docs.typesafe.ai/introduction/quickstart)<br>・[LangChain Quick Start](https://docs.typesafe.ai/cookbooks/langchain_quickstart)<br>・[Dify Marketplace](https://marketplace.dify.ai/plugin/langgenius/typesafe_ai)<br>・[Node-REDとJevでカメラの検知イベントを仕分けるサンプル](https://github.com/ayali/node-red-contrib-jev#camera-event-triage) |
 
 ## 3. 活用事例・参考記事
 
