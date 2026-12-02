@@ -26,11 +26,11 @@ TypeSafe公式Playgroundで、入力した文章をもとにJevの判定を試�
 
 1. [TypeSafe公式Playground](https://console.typesafe.ai/playground)を開き、ログインします。
 
-   > <img src="https://i.gyazo.com/e35d71396a02ec408e25d7ab015ac59e.png" width="450" alt="TypeSafeのGoogleログイン画面" />
+> <img src="https://i.gyazo.com/e35d71396a02ec408e25d7ab015ac59e.png" width="450" alt="TypeSafeのGoogleログイン画面" />
 
 2. ログイン後、左側のサイドバーで「Playground」が選択され、以下のような画面が表示されていればOKです。
 
-   > <img src="https://i.gyazo.com/24a3c6b0df3427b244f6d21b47c4e2c1.png" width="450" alt="ログイン後のPlaygroundにあるStateとQuestionsの入力欄" />
+> <img src="https://i.gyazo.com/24a3c6b0df3427b244f6d21b47c4e2c1.png" width="450" alt="ログイン後のPlaygroundにあるStateとQuestionsの入力欄" />
 
 3. 画面左上の State欄に、以下の文章を入力します。
 
@@ -38,7 +38,7 @@ TypeSafe公式Playgroundで、入力した文章をもとにJevの判定を試�
    ごはんの上にソースをつけたカツがのっています。
    ```
 
-   > <img src="https://i.gyazo.com/18a7821d20e67550bc8de3d0d3ec1f89.png" width="450" alt="State欄に料理の説明を入力した画面" />
+> <img src="https://i.gyazo.com/18a7821d20e67550bc8de3d0d3ec1f89.png" width="450" alt="State欄に料理の説明を入力した画面" />
 
 4. 画面左下のQuestionsで`noul`を選びます。
 
@@ -52,17 +52,17 @@ TypeSafe公式Playgroundで、入力した文章をもとにJevの判定を試�
 
 6. 入力できたら、右下の`Run`ボタンを押します。
 
-   > <img src="https://i.gyazo.com/3ee4b3ed9c7a9c7e52a8c6b1a6efc6e1.png" width="250" alt="赤線で示したinstructionsに質問を入力した画面" />
+> <img src="https://i.gyazo.com/3ee4b3ed9c7a9c7e52a8c6b1a6efc6e1.png" width="250" alt="赤線で示したinstructionsに質問を入力した画面" />
 
 7. 右側のResponseに「はい（true）」の確率が表示されます。この例では98％です。
 
-   > <img src="https://i.gyazo.com/31cab25a7302aebd14eb1de0bac0b7e7.png" width="450" alt="ごはんが入っているか聞いた結果は、はいが98％" />
+> <img src="https://i.gyazo.com/31cab25a7302aebd14eb1de0bac0b7e7.png" width="450" alt="ごはんが入っているか聞いた結果は、はいが98％" />
 
 8. 「いいえ」の確率も試してみましょう。    
 質問を`この料理には麺が入っていますか？`に変えて、もう一度`Run`ボタンを押してみてください。  
 「いいえ」の可能性が高いと読み取れます。
 
-   > <img src="https://i.gyazo.com/780ee3ca02869fa0c750de396071fd54.png" width="450" alt="麺が入っているか聞いた結果は、はいが4％" />
+> <img src="https://i.gyazo.com/780ee3ca02869fa0c750de396071fd54.png" width="450" alt="麺が入っているか聞いた結果は、はいが4％" />
 
 ### 2-2. 候補から一つ選んでみよう（Choice）
 
@@ -86,7 +86,7 @@ TypeSafe公式Playgroundで、入力した文章をもとにJevの判定を試�
 
 4. 右側のResponseで、カツが選ばれたことを確認してみてください。
 
-   > <img src="https://i.gyazo.com/bff31f84f5cd02033e9c14b1bc5c96b7.png" width="450" alt="カツに対応するoption_aが100％で選ばれた結果" />
+> <img src="https://i.gyazo.com/bff31f84f5cd02033e9c14b1bc5c96b7.png" width="450" alt="カツに対応するoption_aが100％で選ばれた結果" />
 
 
 ### 2-3. カツの衣の色を評価してみよう（Score）
@@ -96,11 +96,11 @@ TypeSafe公式Playgroundで、入力した文章をもとにJevの判定を試�
 1. `State` 欄に入っている文字を削除し、`/` を入力します。  
 表示されたメニューから、事前準備でダウンロードした「衣の色が薄いカツ」の画像をアップロードします。
 
-   > <img src="https://i.gyazo.com/eedd67323e61af60eb2958c3f0227ef8.png" width="450" alt="State欄に衣の色が薄いカツの画像をアップロードした画面" />
+> <img src="https://i.gyazo.com/eedd67323e61af60eb2958c3f0227ef8.png" width="450" alt="State欄に衣の色が薄いカツの画像をアップロードした画面" />
 
 2. `Questions` 欄の内容を消し、表示されたカードから `score` を選びます。
 
-   > <img src="https://i.gyazo.com/f7122efefdd762038c1239b01a11ff03.png" width="450" alt="Questions欄の右上にあるscoreカードを赤枠で示した画面" />
+> <img src="https://i.gyazo.com/f7122efefdd762038c1239b01a11ff03.png" width="450" alt="Questions欄の右上にあるscoreカードを赤枠で示した画面" />
 
 3.  `instructions` の中を、以下の文章に置き換えます。
 
@@ -108,7 +108,7 @@ TypeSafe公式Playgroundで、入力した文章をもとにJevの判定を試�
    写真に写っているカツの衣の色を見て、揚げ色を基準に評価してください。
    ```
 
-   > <img src="https://i.gyazo.com/be1f3f58e804804a2c2e86a72593dc75.png" width="450" alt="instructionsに衣の色を評価する質問を入力した画面" />
+> <img src="https://i.gyazo.com/be1f3f58e804804a2c2e86a72593dc75.png" width="450" alt="instructionsに衣の色を評価する質問を入力した画面" />
 
 4. `criteria` に次の3つの基準を上から順に入れ、右下の `Run` ボタンを押します。
 
@@ -124,16 +124,16 @@ TypeSafe公式Playgroundで、入力した文章をもとにJevの判定を試�
    衣に黒っぽく焦げた部分が目立つ
    ```
 
-   > <img src="https://i.gyazo.com/5e56fa2a2cf16a5e713431e7e31635b2.png" width="450" alt="criteriaに3つの評価基準を入力し、右下にRunボタンが表示された画面" />
+> <img src="https://i.gyazo.com/5e56fa2a2cf16a5e713431e7e31635b2.png" width="450" alt="criteriaに3つの評価基準を入力し、右下にRunボタンが表示された画面" />
 
 5. 右側の `Response` でスコアを確認し、判定が「揚げ色がまだ浅い」という評価になっていればOKです。
 
-   > <img src="https://i.gyazo.com/bb55f4ca2505c385bb097ce99342b04b.png" width="450" alt="薄い衣のカツはスコア0.02で、0の評価基準が98％と表示された画面" />
+> <img src="https://i.gyazo.com/bb55f4ca2505c385bb097ce99342b04b.png" width="450" alt="薄い衣のカツはスコア0.02で、0の評価基準が98％と表示された画面" />
 
 6. `State` の画像を「衣がきつね色のカツ」に差し替え、同じ質問と基準で `Run` を押します。  
 右側の `Response` で、1の「衣がきつね色で、揚げ色がちょうどよい」が最も高ければOKです。
 
-   > <img src="https://i.gyazo.com/1b1e043abf075f15c3d08c64d9602a8d.png" width="450" alt="きつね色の衣のカツはスコア1.01で、1の評価基準が98％と表示された画面" />
+> <img src="https://i.gyazo.com/1b1e043abf075f15c3d08c64d9602a8d.png" width="450" alt="きつね色の衣のカツはスコア1.01で、1の評価基準が98％と表示された画面" />
 
 7. `State` の画像を「衣が焦げているカツ」に差し替え、同じ質問と基準で `Run` を押します。  
 右側の `Response` で、2の「衣に黒っぽく焦げた部分が目立つ」が最も高ければOKです。
