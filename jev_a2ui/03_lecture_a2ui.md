@@ -86,7 +86,6 @@ Generative UIは、ブラウザのデモや公開サンプルで試すことが�
 #### ① Gemini Notebook｜スライド作成前の設定
 
 スライドを作る前に、発表用か詳しい資料かを選び、条件などを指定することができます。  
-A2UIは、こうした選択や設定の確認に使うカードに採用されています。
 
 > <img src="https://i.gyazo.com/9b8a0de21d1c584571fe091e893b81c5.png" width="60%" alt="Gemini Notebookでスライドの形式と重点を置くトピックを選ぶ画面" />
 
@@ -102,7 +101,7 @@ Oracleのエージェントが在庫移動案や承認ボタンの構成をA2UI�
 #### ③ Alation × Claude｜同じ分析レポートを2つのアプリで表示
 
 データカタログ製品システムの「Alation」がA2UIで記述した分析レポートを、自社アプリでもClaudeのチャット内でも表示することができます。  
-公式記事では、同じ指標カードやグラフが2つの画面に表示される様子を見比べることが可能です。
+同じ画面構成を複数のアプリで読み取ることが可能になっている例です。
 
 参考1：[Alation公式の画面比較記事](https://www.alation.com/blog/a2ui-traceable-ai-answers/)　  
 参考2：[Alation公式の技術解説](https://www.alation.com/blog/a2ui-mcp-apps-component-catalog/)
