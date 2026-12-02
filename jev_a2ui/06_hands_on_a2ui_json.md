@@ -21,17 +21,17 @@ CodePenで作成したアプリ上で、AIが作ったJSONを貼り付けると�
 
 1.  [CodePen](https://codepen.io/)にログインし、左上の `New Pen` をクリックします。
 
-   > <img src="https://i.gyazo.com/3ad644f2c3cbc88c6b41d8e8ee484f22.png" width="450" alt="既存の作品を黒塗りし、左上のNew Penボタンを赤枠で示したCodePenの画面" />
+> <img src="https://i.gyazo.com/3ad644f2c3cbc88c6b41d8e8ee484f22.png" width="450" alt="既存の作品を黒塗りし、左上のNew Penボタンを赤枠で示したCodePenの画面" />
    
-   2. 新しいPenが開きます。
+2. 新しいPenが開きます。
 
-   > <img src="https://i.gyazo.com/96184c9aad8ce2748df7e206d15a81da.png" width="450" alt="新規Penの初期コード" />
+> <img src="https://i.gyazo.com/96184c9aad8ce2748df7e206d15a81da.png" width="450" alt="新規Penの初期コード" />
   
 
 3. `index.html` と `style.css` に入っている初期コードをすべて消しましょう。  
 （`script.js` にコードが入っている場合は、その内容も消します。）
 
-   > <img src="https://i.gyazo.com/56dcfd52321df354f494a45956c03267.png" width="450" alt="初期コードを消した画面" />
+> <img src="https://i.gyazo.com/56dcfd52321df354f494a45956c03267.png" width="450" alt="初期コードを消した画面" />
 
 4. 以下のHTMLコードを全文コピーし、左上の `index.html` 欄に貼り付けます。
 
@@ -398,12 +398,12 @@ CodePenで作成したアプリ上で、AIが作ったJSONを貼り付けると�
 1. 右側の `サンプルを選ぶ` で `恐竜博物館` を押します。  
 `画面の指示（A2UI JSON）` 欄が自動で入力されたら、`画面を表示する` ボタンを押します。
 
-   > <img src="https://i.gyazo.com/28e70f10cc10667d5ce4c06613678e8d.png" width="450" alt="恐竜博物館を選び、画面の指示にサンプルJSONが入った状態" />
+> <img src="https://i.gyazo.com/28e70f10cc10667d5ce4c06613678e8d.png" width="450" alt="恐竜博物館を選び、画面の指示にサンプルJSONが入った状態" />
 
 2. プレビューに表示された展示にチェックを入れ、`選んだ展示を確認する` ボタンを押します。  
 `操作で送られたデータ` 欄で、選んだ展示の値が `true（選んだ）` になっていることを確認してみてください。
 
-   > <img src="https://i.gyazo.com/843db51d1d576661e2f38d890aad3f9c.png" width="450" alt="恐竜の全身骨格を選んだプレビューと送信データ" />
+> <img src="https://i.gyazo.com/843db51d1d576661e2f38d890aad3f9c.png" width="450" alt="恐竜の全身骨格を選んだプレビューと送信データ" />
 
 他のサンプルも試してみましょう。
 
@@ -476,21 +476,21 @@ https://a2ui.org/specification/v1.0-basic-catalog-implementation-guide/
 
 2. 生成AIサービスのチャット欄に貼り付けて送ります。
 
-   > <img src="https://i.gyazo.com/8819a497e16f4c459c96be00a8b883aa.png" width="450" alt="ChatGPTのチャット欄にサンプルプロンプトを貼り付けた状態" />
+> <img src="https://i.gyazo.com/8819a497e16f4c459c96be00a8b883aa.png" width="450" alt="ChatGPTのチャット欄にサンプルプロンプトを貼り付けた状態" />
 
 3. AIが生成したJSONを全文コピーし、CodePenの `画面の指示（A2UI JSON）` 欄の内容に貼り付けます。  
 貼り付けできたら、`画面を表示する` をボタンを押します。
 
-   > <img src="https://i.gyazo.com/2a86b5222b86c88ce781703ea7754be8.png" width="450" alt="観光スポットのJSONを貼り付けた画面" />
+> <img src="https://i.gyazo.com/2a86b5222b86c88ce781703ea7754be8.png" width="450" alt="観光スポットのJSONを貼り付けた画面" />
 
 4.  プレビューで観光スポットを複数選び、旅行スタイルを一つ選んで `旅行プランを作成する` ボタンを押します。
 
-   > <img src="https://i.gyazo.com/0453e93e715346db19b646c351b41743.png" width="450" alt="観光スポットと旅行スタイルの選択画面" />
+> <img src="https://i.gyazo.com/0453e93e715346db19b646c351b41743.png" width="450" alt="観光スポットと旅行スタイルの選択画面" />
 
 5. `操作で送られたデータ` 欄の内容をコピーしてみましょう。  
 ここには、ボタンを押したときにアプリが受け取ったデータが表示されます。   
 
-   > <img src="https://i.gyazo.com/0cc9a05e870d0659fcdb528fe62a5086.png" width="450" alt="選択した条件の送信データ" />
+> <img src="https://i.gyazo.com/0cc9a05e870d0659fcdb528fe62a5086.png" width="450" alt="選択した条件の送信データ" />
 
 選択を変えてもう一度ボタンを押し、送られた行き先や旅行スタイルの値が変わることを確かめてみてください。 
 
@@ -502,17 +502,17 @@ https://a2ui.org/specification/v1.0-basic-catalog-implementation-guide/
    現在の福井の観光スポット選択画面に、旅行の日数を選ぶ欄を追加してください。
    ```
 
-   > <img src="https://i.gyazo.com/30ec6e748bbe9e0bfc1d83f2bb17d0d1.png" width="450" alt="日数を追加する指示をチャット欄に入力した画面" />
+> <img src="https://i.gyazo.com/30ec6e748bbe9e0bfc1d83f2bb17d0d1.png" width="450" alt="日数を追加する指示をチャット欄に入力した画面" />
 
 
 2. 返ってきたJSONを `画面の指示（A2UI JSON）` 欄に貼り替え、`画面を表示する` ボタンを押します。  
 
-   > <img src="https://i.gyazo.com/38e8bbaf59239bc8cfdd2148d6a99120.png" width="450" alt="日数を追加したJSON" />
+> <img src="https://i.gyazo.com/38e8bbaf59239bc8cfdd2148d6a99120.png" width="450" alt="日数を追加したJSON" />
 
 3. 好きな日数を選んで `旅行プランを作成する` ボタンを押します。  
 `操作で送られたデータ` に、観光スポットに加えて選んだ日数の値も含まれていることを確認してみてください。
 
-   > <img src="https://i.gyazo.com/080d8619fb5fb50faa7930a71bdc212d.png" width="450" alt="2泊3日を選択したときの送信結果" />
+> <img src="https://i.gyazo.com/080d8619fb5fb50faa7930a71bdc212d.png" width="450" alt="2泊3日を選択したときの送信結果" />
 
 ## 3. Tips
 
