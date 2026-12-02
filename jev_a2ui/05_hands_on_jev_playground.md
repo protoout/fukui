@@ -138,7 +138,7 @@ TypeSafe公式Playgroundで、入力した文章をもとにJevの判定を試�
 7. `State` の画像を「衣が焦げているカツ」に差し替え、同じ質問と基準で `Run` を押します。  
 右側の `Response` で、2の「衣に黒っぽく焦げた部分が目立つ」が最も高ければOKです。
 
-> <img src="https://i.gyazo.com/19fd17b1edda0581131d0cacd5ad6b0a.png" width="450" alt="衣が焦げているカツ" />
+> <img src="https://i.gyazo.com/474b1fd06299e500966fc72e6e428d48.png" width="450" alt="焦げたカツの判定結果。スコアは1.99／2で、基準2が99％" />
 
 ## 3. Tips
 
