@@ -14,6 +14,8 @@
 
 - [座学：Generative UIを実現する仕組みの一つ「A2UI」に触れよう](./03_lecture_a2ui.md)
 - [ハンズオン：Generative UIに触れながら旅行の計画を立ててみよう](./04_hands_on_a2ui_playground.md)
+- [ハンズオン：JSONから画面を表示して、A2UIの裏側を体験しよう](./06_hands_on_a2ui_json.md)
+
 
 ### ■ 意思決定モデル（Jev）
 
