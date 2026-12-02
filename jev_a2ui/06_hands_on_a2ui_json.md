@@ -478,7 +478,7 @@ https://a2ui.org/specification/v1.0-basic-catalog-implementation-guide/
 
    > <img src="https://i.gyazo.com/8819a497e16f4c459c96be00a8b883aa.png" width="450" alt="ChatGPTのチャット欄にサンプルプロンプトを貼り付けた状態" />
 
-3. AIが返したJSONをコピーし、CodePenの `画面の指示（A2UI JSON）` 欄の内容に貼り付けます。  
+3. AIが生成したJSONを全文コピーし、CodePenの `画面の指示（A2UI JSON）` 欄の内容に貼り付けます。  
 貼り付けできたら、`画面を表示する` をボタンを押します。
 
    > <img src="https://i.gyazo.com/2a86b5222b86c88ce781703ea7754be8.png" width="450" alt="観光スポットのJSONを貼り付けた画面" />
