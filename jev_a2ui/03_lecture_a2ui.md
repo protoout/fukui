@@ -8,8 +8,6 @@
 
 Generative UIとは、AIが会話の内容に合わせて、ボタンやグラフなどを使った画面をその場で組み立てて返す仕組みです。    
 
-参考：[Google CloudによるGenerative UIの解説](https://cloud.google.com/discover/generative-ui?hl=ja)
-
 ### 1-1. 生成AIのテキストチャットとGenerative UIの違い
 
 テキストチャットでは希望を文章で伝えますが、Generative UIではチャットに表示されたカードやフォームを操作して、候補を選んだり条件を変えることができます。  
@@ -56,15 +54,6 @@ Generative UIは、ブラウザのデモや公開サンプルで試すことが�
 
 参考：[Google CloudによるGenerative UIの解説](https://cloud.google.com/discover/generative-ui?hl=ja)
 
-#### ◼️ 宣言型の代表例
-
-宣言型の実装に使える仕組みの一つとして、2026年11月、Googleから **A2UI 1.0** が登場しました。  
-A2UIは、AIが画面の構成をアプリに伝えるための共通ルールです。 
-
-今回はA2UIを使い、アプリに用意した部品の選び方や並べ方を変えると、同じ情報でも見せ方がどう変わるかを試してみましょう。
-
-参考：[GoogleによるA2UI 1.0の公開発表](https://developers.googleblog.com/a2ui-10-build-delightful-fast-reliable-agentic-experiences/)  
-
 #### ◼️ 参考資料（Google Cloud以外の解説）
 
 - [CopilotKitの開発者向けガイド](https://copilotkit-public-assets.s3.us-east-1.amazonaws.com/socials/generative-ui-guide.pdf#page=5)：CopilotKitのガイドでも、画面構成の自由度に応じて「静的」「宣言型」「自由形式」の3つを紹介しています。
@@ -72,10 +61,25 @@ A2UIは、AIが画面の構成をアプリに伝えるための共通ルール�
 
 ## 2. A2UIについて
 
-A2UI（Agent-to-UI）とは、Googleが2025年12月にオープンソースで公開した、AIエージェントとアプリの間で画面の構成を伝える **プロトコル（通信ルール）** です。  
+従来のGenerative UIの実装には、次のような課題がありました。
 
-> プロトコルは、機器やアプリが情報をやり取りするときの共通の決まりのことです。     
-> 例えば、機器ごとに端子の形が違う場合、それぞれに合うケーブルが必要ですが、端子の形がUSB Type-Cで揃っていれば、同じケーブルを複数の機器に繋げることができます。  
+- 操作の自由度 — 用意済みの画面では、新しい操作を追加しにくい。
+- 見た目の一貫性 — AIが生成した画面コードでは、既存のデザインにそろえにくい。
+- 安全性 — AIが生成したコードを実行するには、安全対策が必要。
+- 別のアプリへの展開 — 指示の形式が違うと、アプリごとに調整が必要。
+
+こうした課題を背景に、Googleは2025年12月に **「A2UI（Agent-to-UI）」** をオープンソースで公開しました。
+
+A2UIは、AIエージェントが「どの部品をどう並べるか」を共通の形式でアプリに伝えるための **プロトコル（通信ルール）** です。  
+対応するアプリは、受け取った指示に沿って、用意している部品で画面を組み立てます。
+
+> プロトコル：機器やアプリが情報をやり取りするときの共通の決まりのこと 
+
+参考：[GoogleによるA2UIの初回発表](https://developers.googleblog.com/en/introducing-a2ui-an-open-project-for-agent-driven-interfaces/)
+
+2026年11月には **A2UI 1.0** が登場しました。
+
+参考：[GoogleによるA2UI 1.0の公開発表（2026年11月）](https://developers.googleblog.com/a2ui-10-build-delightful-fast-reliable-agentic-experiences/)
 
 ### 2-1. A2UIの実装例
 
