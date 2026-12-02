@@ -414,7 +414,7 @@ CodePenで作成したアプリ上で、AIが作ったJSONを貼り付けると�
 <details>
 <summary>サンプルプロンプトを表示する</summary>
 
-```text
+```md
 あなたはA2UI（Agent-to-User Interface）のUI生成エージェントです。
 
 私が指定する内容に合わせて、A2UI 1.0の仕様に準拠したUIのJSONを生成してください。
