@@ -21,7 +21,7 @@ Generative UIとは、AIが会話の内容に合わせて、ボタンやグラ�
 
 一方で右のGenerative UIでは、予算の目安がカードで表示され、観光スポットやグルメなどの項目ごとにプランの違いを視覚的に比べることができます。
 
-> <img src="https://i.gyazo.com/81dd80230b39fa3a2e6cc63b61676b04.png" width="70%" alt="福井旅行の3つのプランを、左は文章で、右はカードと比較表で表示した例" />
+> <img src="https://i.gyazo.com/f9e28cef00da855ca1c5435a5579bfe9.png" width="70%" alt="福井旅行のプランを、左は文章、右はカードと比較表で表示した例" />
 
 ### 1-2. Generative UIを試すには
 
