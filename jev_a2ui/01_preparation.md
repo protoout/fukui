@@ -16,14 +16,8 @@ Googleアカウントを使うか、下のフォームに入力して、アカ�
 
 ### 2. 生成AIサービスのアカウント作成・ログイン
 
-以下の生成AIサービスから **1つ** を選び、アカウント（無料版）を作成してください。  
-アカウントがある方は当日使用するパソコンで、ログインできるか確認をしてください。
-
-【生成AIサービス】
-- [ChatGPT](https://chatgpt.com/)
-- [Gemini](https://gemini.google.com/)
-- [Copilot](https://copilot.microsoft.com/)
-- [Claude](https://claude.ai/)
+以下の生成AIサービス（ChatGPT・Gemini・Copilotなど）から **1つ** を選び、アカウント（無料版）を作成してください。  
+アカウントがある方は、ログインできるか確認をしてください。
 
 【ログイン後の画面（例：ChatGPT）】
 以下のような画面になっていればOKです。
