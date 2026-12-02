@@ -77,16 +77,8 @@ A2UI（Agent-to-UI）とは、Googleが2025年12月にオープンソースで�
 > プロトコルは、機器やアプリが情報をやり取りするときの共通の決まりのことです。     
 > 例えば、機器ごとに端子の形が違う場合、それぞれに合うケーブルが必要ですが、端子の形がUSB Type-Cで揃っていれば、同じケーブルを複数の機器に繋げることができます。  
 
-### 2-1. A2UIの実装例「旅行プランアプリ」
+### 2-1. A2UIの実装例
 
-A2UIの公式サンプル「Travel A2UI」では、旅行の条件に応じて表示されるフライトの候補や旅程を、ブラウザ上で確認できます。
-AIがA2UIで画面の構成を伝え、アプリが用意したカードなどの部品を使って表示します。  
-
-> <img src="https://i.gyazo.com/6cb24472de3e74ed93bfdb297bc981b3.png" width="70%" alt="Travel A2UIで沖縄旅行の帰りの航空便を比較する画面" />
-
-> <img src="https://i.gyazo.com/1c500b0c58fe61ef7c26c38eeda49f4c.png" width="70%" alt="Travel A2UIで沖縄旅行の日ごとの予定と、選んだ航空便・宿泊先を表示した画面" />
-
-参考：[A2UIの公式サンプル「Travel A2UI」](https://a2ui.org/quickstart/step-by-step/)
 
 ### 2-2. A2UIの仕組みに触れよう
 
@@ -118,6 +110,16 @@ JSONでは、たとえば `"text": "森の宿"` のように、「項目名」�
 
 - [A2UI Quickstart](https://a2ui.org/quickstart/) — 公式サンプルの動かし方を確認できます。
 - [A2UI公式GitHubリポジトリ](https://github.com/a2ui-project/a2ui) — サンプルコードを確認したり、GitHub Codespacesで試すことができます。
+
+A2UIの公式サンプル「Travel A2UI」では、旅行の条件に応じて表示されるフライトの候補や旅程を、ブラウザ上で確認できます。
+AIがA2UIで画面の構成を伝え、アプリが用意したカードなどの部品を使って表示します。  
+
+> <img src="https://i.gyazo.com/6cb24472de3e74ed93bfdb297bc981b3.png" width="70%" alt="Travel A2UIで沖縄旅行の帰りの航空便を比較する画面" />
+
+> <img src="https://i.gyazo.com/1c500b0c58fe61ef7c26c38eeda49f4c.png" width="70%" alt="Travel A2UIで沖縄旅行の日ごとの予定と、選んだ航空便・宿泊先を表示した画面" />
+
+参考：[A2UIの公式サンプル「Travel A2UI」](https://a2ui.org/quickstart/step-by-step/)
+
 
 #### 活用事例など
 
