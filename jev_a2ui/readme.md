@@ -12,8 +12,8 @@
 
 ### ■ Generative UI（A2UI）
 
-- [座学：Generative UI（生成UI）を実現する仕組みの一つ「A2UI」に触れよう](./03_lecture_a2ui.md)
-- [ハンズオン：Generative UI（生成UI）に触れながら旅行の計画を立ててみよう](./04_hands_on_a2ui_playground.md)
+- [座学：Generative UIを実現する仕組みの一つ「A2UI」に触れよう](./03_lecture_a2ui.md)
+- [ハンズオン：Generative UIに触れながら旅行の計画を立ててみよう](./04_hands_on_a2ui_playground.md)
 
 ### ■ 意思決定モデル（Jev）
 
