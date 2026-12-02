@@ -76,7 +76,7 @@ A2UI Playgroundで福井旅行の計画を立てる
 
 ## 3. Tips
 
-### AIはどうやって画面の部品を選ぶ？
+### 3-1. AIはどうやって画面の部品を選ぶ？
 
 AIは依頼や会話の流れを読み、使える部品の一覧（カタログ）から、目的に合う部品を選びます。  
 
@@ -87,6 +87,19 @@ AIは依頼や会話の流れを読み、使える部品の一覧（カタログ
 旅行のタイムスケジュールでは、日付ごとに予定を時刻順に並べると見やすいため、`Agenda` が選ばれています。
 
 > <img src="https://i.gyazo.com/ea0b161f5aedf290dae24f205d56d1b6.png" width="450" alt="左側の旅行スケジュールと右側のExpressにあるAgendaの指定が対応している画面" />
+
+### 3-2. Componentsでほかの部品を見てみよう
+
+A2UI PlaygroundのComponentsタブでは、さまざまな画面部品を見ることができます。  
+気になる部品を開いて、どんな情報を表示できるか見てみましょう。
+
+参考：[Components一覧](https://a2ui.open.bot/components)
+
+> <img src="https://i.gyazo.com/774a539d730c23ea4645d0a7de68d42b.png" width="450" alt="A2UI PlaygroundのComponentsタブで画面部品を一覧できる画面" />
+
+たとえば、Playgroundには、地図に観光スポットを番号付きのピンで表示する `MapView` があります。  
+
+> <img src="https://i.gyazo.com/9ffddd6c36bee24fe6780b422ea9f6ba.png" width="450" alt="ComponentsタブにあるMapViewの表示例。地図上に観光スポットのピンが並んでいる。" />
 
 ## 4. チャレンジ
 
@@ -99,7 +112,7 @@ AIは依頼や会話の流れを読み、使える部品の一覧（カタログ
 
 ### 4-2. Componentsで選んだ部品を指定して試してみよう
 
-さまざまな画面部品を見ることができる[Components一覧](https://a2ui.open.bot/components)を参考に、Componentsタブから気になる部品を一つ選びましょう。  
+3-2を参考に、Componentsタブから気になる部品を一つ選びましょう。  
 部品名をプロンプトに入れ、どんな表示になるか試してみてください。
 
 【例】Aさん、Bさん、Cさんの3人が行きたい観光スポットを整理する（部品：Avatar）
