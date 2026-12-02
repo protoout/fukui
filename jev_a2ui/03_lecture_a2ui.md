@@ -1,4 +1,4 @@
-# Generative UI（生成UI）を実現する仕組みの一つ「A2UI」に触れよう
+# Generative UIを実現する仕組みの一つ「A2UI」に触れよう
 
 現在（2026年11月時点）、「Generative UI（生成UI）」という技術によって、AIとのチャットでは文章に加えて、表やグラフを表示したり、画面上で候補を選んだりできるようになっています。
 
@@ -6,14 +6,13 @@
 
 ## 1. Generative UI（生成UI）とは
 
-Generative UI（生成UI）とは、AIが会話の内容に合わせて、ボタンやグラフなどを使った画面をその場で組み立てて返す仕組みです。    
-この教材では「生成UI」と呼んでいきます。
+Generative UIとは、AIが会話の内容に合わせて、ボタンやグラフなどを使った画面をその場で組み立てて返す仕組みです。    
 
-参考：[Google Cloud「生成 UI とは」](https://cloud.google.com/discover/generative-ui?hl=ja)
+参考：[Google CloudによるGenerative UIの解説](https://cloud.google.com/discover/generative-ui?hl=ja)
 
-### 1-1. 生成AIのテキストチャットと生成UIの違い
+### 1-1. 生成AIのテキストチャットとGenerative UIの違い
 
-テキストチャットでは希望を文章で伝えますが、生成UIではチャットに表示されたカードやフォームを操作して、候補を選んだり条件を変えることができます。  
+テキストチャットでは希望を文章で伝えますが、Generative UIではチャットに表示されたカードやフォームを操作して、候補を選んだり条件を変えることができます。  
 
 簡単な質問にはテキスト回答で十分ですが、予約のように複数の項目を入力するときは、カレンダーで空いている日や時間帯を見ながら選べると、希望の日時を指定しやすくなります。
 
@@ -22,14 +21,14 @@ Generative UI（生成UI）とは、AIが会話の内容に合わせて、ボタ
 生成AIに「福井旅行に行きます。プランを3つ出してください」と頼むと、左のテキストチャットでは、3つのプランが文章で返ってきます。  
 気に入ったプランがあれば、「定番満喫コースでお願いします」と入力して、希望を伝えます。
 
-一方で右の生成UIでは、予算の目安がカードで表示され、観光スポットやグルメなどの項目ごとにプランの違いを視覚的に比べることができます。
+一方で右のGenerative UIでは、予算の目安がカードで表示され、観光スポットやグルメなどの項目ごとにプランの違いを視覚的に比べることができます。
 
 > <img src="https://i.gyazo.com/81dd80230b39fa3a2e6cc63b61676b04.png" width="70%" alt="福井旅行の3つのプランを、左は文章で、右はカードと比較表で表示した例" />
 
-### 1-2. 生成UIを試すには
+### 1-2. Generative UIを試すには
 
-生成UIは、ブラウザのデモや公開サンプルで試すことができたり、自分のアプリに組み込んで使う方法もあります。  
-また、ChatGPT、Gemini、Claudeなど、生成UIに対応する身近な生成AIサービスでも体験することが可能です。  
+Generative UIは、ブラウザのデモや公開サンプルで試すことができたり、自分のアプリに組み込んで使う方法もあります。  
+また、ChatGPT、Gemini、Claudeなど、Generative UIに対応する身近な生成AIサービスでも体験することが可能です。  
  
 - **ChatGPTのIntelligent UI**：質問に合わせて、操作できるグラフやフォームがチャット内に表示されます。   
 参考：[ChatGPT公式ヘルプ](https://help.openai.com/en/articles/20001598-intelligent-ui-in-chatgpt)
@@ -40,7 +39,7 @@ Generative UI（生成UI）とは、AIが会話の内容に合わせて、ボタ
 
 > <img src="https://i.gyazo.com/431f2cbacc4a483411d069ceb79aa2b6.png" width="70%" alt="ChatGPT・Gemini・Claudeで生成した旅行プランの画面を並べた比較" />
 
-### 1-3. 生成UIをアプリに組み込むには
+### 1-3. Generative UIをアプリに組み込むには
 
 自分のアプリに組み込む場合は、どのような方法があるのでしょうか。
 
@@ -55,7 +54,7 @@ Generative UI（生成UI）とは、AIが会話の内容に合わせて、ボタ
 | 宣言型（Declarative） | AIが「左に写真、右に料金」と指定し、アプリが手元の部品を組み合わせて表示します。 | **A2UI**、Open-JSON-UI |
 | 自由形式（Open-Ended） | AIが写真と料金を並べる画面のコードを生成し、アプリが表示します。 | MCP Apps |
 
-参考：[Google Cloud「生成 UI とは」](https://cloud.google.com/discover/generative-ui?hl=ja)
+参考：[Google CloudによるGenerative UIの解説](https://cloud.google.com/discover/generative-ui?hl=ja)
 
 #### ◼️ 宣言型の代表例
 
