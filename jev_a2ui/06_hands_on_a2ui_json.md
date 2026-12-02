@@ -506,7 +506,6 @@ https://a2ui.org/specification/v1.0-basic-catalog-implementation-guide/
 
 
 2. 返ってきたJSONを `画面の指示（A2UI JSON）` 欄に貼り替え、`画面を表示する` ボタンを押します。  
-プレビューに旅行の日数を選ぶ欄が追加されたことを確認してみてください。
 
    > <img src="https://i.gyazo.com/38e8bbaf59239bc8cfdd2148d6a99120.png" width="450" alt="日数を追加したJSON" />
 
