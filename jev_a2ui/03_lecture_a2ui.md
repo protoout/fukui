@@ -92,7 +92,7 @@ AIがA2UIで画面の構成を伝え、アプリが用意したカードなど�
 
 アプリには、画像や文字、ボタンなどの画面部品（コンポーネント）が用意されています。     
 
-> <img src="https://i.gyazo.com/f5417fd2cc4141f66e84d526a869c6d3.png" width="70%" alt="A2UI Playgroundの標準コンポーネント一覧を青枠で示した画面" />
+> <img src="https://i.gyazo.com/f5417fd2cc4141f66e84d526a869c6d3.png" width="60%" alt="A2UI Playgroundの標準コンポーネント一覧を青枠で示した画面" />
 
 参考：[A2UI Playgroundのコンポーネント一覧](https://a2ui.open.bot/components)
 
