@@ -514,17 +514,12 @@ https://a2ui.org/specification/v1.0-basic-catalog-implementation-guide/
 
    > <img src="https://i.gyazo.com/080d8619fb5fb50faa7930a71bdc212d.png" width="450" alt="2泊3日を選択したときの送信結果" />
 
-> <img src="https://i.gyazo.com/d8e4e99174791b21266e5223f7abed3d.png" width="450" alt="2泊3日を選んだ画面と送信データ" />
-
-
 ## 3. Tips
 
 ### カタログでほかの部品を見てみよう
 
-今回のハンズオンで使う部品はこちらです。   
+今回のハンズオンで使う部品は[A2UI 1.0 基本カタログの部品一覧](https://a2ui.org/specification/v1.0-basic-catalog-implementation-guide/#1-components)です。   
 部品一覧を開いて、画像を表示する部品や日付を選ぶ部品など、ほかにどんな部品があるか見てみましょう。
-
-参考：[A2UI 1.0 基本カタログの部品一覧](https://a2ui.org/specification/v1.0-basic-catalog-implementation-guide/#1-components)
 
 【今回登場したComponents】
 
