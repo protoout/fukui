@@ -11,6 +11,15 @@ TypeSafe公式Playgroundで、入力した文章をもとにJevの判定を試�
 
 > <img src="https://i.gyazo.com/31cab25a7302aebd14eb1de0bac0b7e7.png" width="450" alt="ごはんが入っているか聞いた結果は、はいが98％" />
 
+### 1-1. 事前準備
+
+以下衣の色が異なるカツの画像を3枚使用します。  
+それぞれリンクを開き、ダウンロードしてください。
+
+1. [衣の色が薄いカツ](https://gyazo.com/c461c02f31f0a2110962bf7d5dfe6aba)
+2. [衣がきつね色のカツ](https://gyazo.com/2215573b2d848180f94528dbcea0fd3f)
+3. [衣が焦げているカツ](https://gyazo.com/19fd17b1edda0581131d0cacd5ad6b0a)
+
 ## 2. ハンズオン：3つの判定を試そう
 
 ### 2-1. 「はい」「いいえ」の確率を試そう（Noul）
