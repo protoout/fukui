@@ -21,10 +21,9 @@
 
 - [座学：意思決定モデル「Jev」に触れてみよう](./02_lecture_jev.md)
 
-## 参考
-
-- [ハンズオン：Jevで料理に関する判定をしてみよう](./05_hands_on_jev_playground.md)
+---
 
 ### 参考資料（A2UIとjev）
 
+- [ハンズオン：Jevで料理に関する判定をしてみよう【従量課金制】](./05_hands_on_jev_playground.md)
 - [Fast, reliable A2UI, with swappable inference formats（Google Developers Blog）](https://developers.googleblog.com/fast-reliable-a2ui/)
