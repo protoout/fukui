@@ -4,7 +4,7 @@
 
 ### AIクリエイティブラボ
 
-- [意思決定モデル「Jev」と生成UI「A2UI」](./jev_a2ui/)
+- [Generative UI「A2UI」と意思決定モデル「Jev」](./jev_a2ui/)
 - [MCPとDify](./mcp_dify/)
 
 ## 2025年
