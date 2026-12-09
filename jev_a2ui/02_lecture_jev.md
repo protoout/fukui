@@ -85,7 +85,7 @@ Jevは、ブラウザの[TypeSafe公式Playground](https://console.typesafe.ai/p
 ## 3. 活用事例・参考記事
 
 - [文章を返さないAI「Jev」を試してみた ── 社内問い合わせのエスカレーション先は判定できるか](https://zenn.dev/yesodco/articles/yesod-jev-typesafe-inquiry-triage)
-- [「見てみたかった世界が、ここに集まった」卒業後も“つくる”を楽しむ仲間たちのMVPイベント#5](https://note.com/protoout/n/ncebcf1c89844#8e8d5a92-1f16-4dc9-aa87-29774acbc869)
+- [麻雀の状況判断アプリ作ってみた。](https://note.com/protoout/n/ncebcf1c89844#8e8d5a92-1f16-4dc9-aa87-29774acbc869)
 - [TypeSafe AI JevとDifyで、保育者の「声かけ」を振り分ける小さなプロトタイプつくってみた](https://x.com/riyu__li/status/2101895097344561196)
 - [Mesa × Jevで“判断する避難者”を作る ― 判断特化AIを避難シミュレーションに組み込むには](https://qiita.com/rino_yume/items/416e9f4c2b4ed1f19a81)
 - [Jev にゲームをプレイさせてみたい！](https://qiita.com/yu-Matsu/items/5c0915a70cc3afba4552)
