@@ -526,7 +526,7 @@ A2UIのバージョンや公式リファレンスをプロンプトに記載し�
 CodePenの画面右上のメニューをクリックし、Console（コンソール）を開きます。    
 表示されたエラーログをコピーし、AIにも相談してみましょう。
 
-> <img src="https://i.gyazo.com/3f290229d3a5e414d9fbf9a00617cf48.png" alt="画像">
+> <img src="https://i.gyazo.com/3f290229d3a5e414d9fbf9a00617cf48.png" width="450" />
 
 #### ◼️ 公式リファレンスをもとにAIと修正しよう
 
