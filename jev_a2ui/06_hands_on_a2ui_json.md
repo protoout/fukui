@@ -516,7 +516,23 @@ https://a2ui.org/specification/v1.0-basic-catalog-implementation-guide/
 
 ## 3. Tips
 
-### カタログでほかの部品を見てみよう
+### 3-1. JSONがうまく表示されない場合
+
+AIが生成したJSONは、必ずしも指定した実行環境の仕様に準拠しているとは限りません。  
+A2UIのバージョンや公式リファレンスをプロンプトに記載していても、AIが存在しないプロパティや設定値を生成する場合があります。
+
+#### ◼️ エラーログを確認する
+
+CodePenの画面右上のメニューをクリックし、Console（コンソール）を開きます。    
+表示されたエラーログをコピーし、AIにも相談してみましょう。
+
+> <img src="https://i.gyazo.com/3f290229d3a5e414d9fbf9a00617cf48.png" alt="画像">
+
+#### ◼️ 公式リファレンスをもとにAIと修正しよう
+
+[A2UI 1.0 Basic Catalog 公式リファレンス](https://a2ui.org/specification/v1.0-basic-catalog-implementation-guide/)を添えて、AIにJSONの修正を依頼してみましょう。
+
+### 3-2. カタログでほかの部品を見てみよう
 
 今回のハンズオンで使う部品は[A2UI 1.0 基本カタログの部品一覧](https://a2ui.org/specification/v1.0-basic-catalog-implementation-guide/#1-components)です。   
 部品一覧を開いて、画像を表示する部品や日付を選ぶ部品など、ほかにどんな部品があるか見てみましょう。
