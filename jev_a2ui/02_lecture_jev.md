@@ -73,7 +73,7 @@ Jevの判定結果をもとに、通知を出したり担当先を振り分け�
 
 ### 2-3. Jevの取り入れ方
 
-Jevは、ブラウザの[TypeSafe公式Playground](https://console.typesafe.ai/playground)で試すことができます。  
+Jevは、ブラウザの[TypeSafe公式Playground](https://console.typesafe.ai/playground)で試すことができます。（従量課金制）     
 また、開発ツールを使って実装を進めたり、アプリやワークフローに組み込んで使うこともできます。
 
 | 方法 | 使い方 | 参考記事 |
